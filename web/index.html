@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PagePal</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>PagePal</h1>
+      <div class="row">
+        <input id="api" placeholder="API base (leave blank if same origin)" />
+      </div>
+      <div class="row">
+        <input id="url" placeholder="https://example.com/article" />
+        <button id="ingest">Add URL</button>
+      </div>
+      <div id="ctx"></div>
+      <div class="chat" id="chat"></div>
+      <div class="row">
+        <input id="msg" placeholder="Ask about the pages you added…" />
+        <button id="send">Send</button>
+      </div>
+      <p class="hint">Memory is tied to your session (one Agent instance per session).</p>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

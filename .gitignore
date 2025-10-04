@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# build output
+dist/
+.project
+.terraform
+.wrangler/
+
+# local env
+.env
+.env.*

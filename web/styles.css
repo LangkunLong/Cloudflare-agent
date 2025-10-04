@@ -1,0 +1,16 @@
+
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0b1020; color:#e5e8ff; margin:0; }
+main { max-width: 760px; margin: 40px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; font-weight: 700; }
+.row { display:flex; gap:8px; margin: 8px 0; }
+.row input { flex:1; padding:10px 12px; border-radius:12px; border:1px solid #2a335a; background:#0f1630; color:#e5e8ff; }
+button { padding:10px 14px; border-radius:12px; border:1px solid #394273; background:#1a2146; color:#e5e8ff; cursor:pointer; }
+button:hover { filter: brightness(1.1); }
+.chat { border:1px solid #2a335a; border-radius:16px; min-height: 240px; padding: 12px; display:flex; flex-direction:column; gap:10px; background:#0f1630; }
+.bubble { padding:10px 12px; border-radius: 14px; max-width: 85%; white-space: pre-wrap; }
+.bubble.user { align-self:flex-end; background:#243063; }
+.bubble.assistant { align-self:flex-start; background:#15214f; }
+.bubble.system { align-self:center; background:#111a3e; font-size: 12px; color:#b0b8ff;}
+#ctx { font-size: 12px; color:#9aa3ff; margin: 4px 0 8px; min-height: 16px;}
+.hint { opacity: 0.7; font-size: 12px; }
